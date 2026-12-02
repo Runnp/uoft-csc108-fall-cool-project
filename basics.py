@@ -1,3 +1,10 @@
+"""2. Create a program basics.py that imports card and deck. In the main body of the program program, do the following:
+• Create a Card with suit “H” and rank “5”.
+• Create another Card with suit “D” and rank “8”.
+• Print the two cards, using plain old print.
+• Use < to compare the two cards and print a message if the first one is smaller.
+"""
+
 from card import Card
 from deck import Deck
 

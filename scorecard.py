@@ -1,5 +1,4 @@
 class Scorecard:
-
     def __init__(self) -> None:
         self.games = 0
         self.hands = 0

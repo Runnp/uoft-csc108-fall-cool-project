@@ -653,3 +653,76 @@ def bubble_sort(L: list) -> None:
         for index in range(len(L)-1-iteration):
             if L[index] > L[index + 1]:
                 L[index], L[index + 1] = L[index + 1], L[index]
+
+
+"""
+Instantiation
+Initialization
+Declaration
+
+Object Oriented Programming (OOP) is an approach to developing code. The goal is to create “objects” that interact with one another.
+
+class Student:
+
+    def __init__(self, name: str, gpa: float, sid: int) -> None:
+        self.name = name
+        self.CGPA = gpa
+        self.ID = sid
+        
+# Task 1
+x = Student('Max Loot', 3.9, 1234)
+print(x.name)
+print(x.CGPA)
+print(x.ID)
+
+
+class Student:
+    def __init__(self, name: str, gpa: float, sid: int) -> None:
+        self.name = name
+        self.CGPA = gpa
+        self.ID = sid
+
+
+def passing(students: list, grade: float) -> list:
+    output = []
+    for students in students:
+        if students.CGPA >= grade:
+            output.append(students.name)
+    return output
+
+# Task 2
+w = Student('Pro Gamr', 2.4, 5678)
+x = Student('Max Loot', 3.9, 1234)
+y = Student('Law Zing', 2.9, 2468)
+z = Student('Ash Born', 3.5, 3579)
+l = [w, x, y, z]
+print(passing(l, 2.5))
+print(passing(l, 3.0))
+
+
+class Student:
+    def __init__(self, name: str, gpa: float, sid: int) -> None:
+        self.name = name
+        self.CGPA = gpa
+        self.ID = sid
+
+
+def find_student(students: list, name: str) -> bool:
+    for student in students:
+        if student.name == name:
+            return True
+    return False
+
+
+# Task 3
+w = Student('Pro Gamr', 2.4, 5678)
+x = Student('Max Loot', 3.9, 1234)
+y = Student('Law Zing', 2.9, 2468)
+z = Student('Ash Born', 3.5, 3579)
+l = [w, x, y, z]
+print(find_student(l, 'Misty Carp'))
+print(find_student(l, 'Max Loot'))
+
+
+
+"""

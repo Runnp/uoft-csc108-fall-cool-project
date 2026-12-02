@@ -13,4 +13,4 @@ under-represented in many years.
 3. How the findings could be used. Give one reasonable use and one possible misuse of your findings or of the dataset.
 * I imagine applying these results while comparing to archived historical documents. To measure effective changes in
  government organization. Also, modeling future data based on derivative of changed might be helpful for government
- resource management purposes. While reviewing those numbers, I myself got to know a lot of new things about my country.
+ resource management purposes.

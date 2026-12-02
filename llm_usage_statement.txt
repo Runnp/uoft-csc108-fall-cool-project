@@ -1,4 +1,3 @@
 Disclaimer:
-ChatGPT was used in finding dataset, debugging, and testing the program.
-I tried to code by myself and did all the designing, planning, and
-presenting of the project.
+ChatGPT was used while testing and debugging the program.
+I tried to code by myself, and did all the writing, designing, planning, and presenting of the project.
